@@ -1,0 +1,282 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #171717;
+  --ink: #f5f5f5;
+  --body: #b5b3b3;
+  --muted: #8f8f8f;
+  --rule: #2a2a2a;
+  --card: #0d0d0d;
+  --night: #050505;
+  --on-night: #f5f5f5;
+  --accent: #7fb2ff;
+  --button-text: #050505;
+  --panel: #111111;
+  --field-line: rgba(255, 255, 255, 0.25);
+  --danger: #ffb4a8;
+  --selection: #7fb2ff;
+  --selection-ink: #050505;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --paper: #f2f2f2;
+  --ink: #151515;
+  --body: #6d6d6d;
+  --muted: #6d6d6d;
+  --rule: #e5e5e5;
+  --card: #ffffff;
+  --night: #f2f2f2;
+  --on-night: #151515;
+  --accent: #0054a5;
+  --button-text: #ffffff;
+  --panel: #e8e8e8;
+  --field-line: #cfcfcf;
+  --danger: #9f2d2d;
+  --selection: #0054a5;
+  --selection-ink: #ffffff;
+}
+
+@theme {
+  --font-sans: var(--font-sans-bn), "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-serif: var(--font-serif-bn), var(--font-latin-serif), Georgia, "Times New Roman", serif;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-body: var(--body);
+  --color-muted: var(--muted);
+  --color-rule: var(--rule);
+  --color-card: var(--card);
+  --color-night: var(--night);
+  --color-on-night: var(--on-night);
+  --color-accent: var(--accent);
+  --color-button-text: var(--button-text);
+  --color-danger: var(--danger);
+}
+
+html {
+  background: var(--paper);
+}
+
+body {
+  background: var(--paper);
+  color: var(--body);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.875;
+}
+
+::selection {
+  background: var(--selection);
+  color: var(--selection-ink);
+}
+
+.number-panel {
+  background:
+    radial-gradient(ellipse at 18% 0%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 52%),
+    var(--panel);
+}
+
+.chapter-doodle {
+  width: min(78%, 15rem);
+  height: 72%;
+  object-fit: contain;
+  filter: invert(1);
+}
+
+[data-theme="light"] .chapter-doodle {
+  filter: none;
+}
+
+.topic-thumb {
+  width: min(88%, 16rem);
+  height: 78%;
+  object-fit: contain;
+}
+
+.topic-figure {
+  margin: 0 0 1.75rem;
+}
+
+.topic-figure svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.topic-figure text {
+  font-family: var(--font-sans);
+  fill: #151515;
+}
+
+.field,
+.area {
+  width: 100%;
+  color: var(--ink);
+  font: inherit;
+}
+
+.field {
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--field-line);
+  padding: 0.7rem 0;
+}
+
+.area {
+  min-height: 9rem;
+  background: var(--card);
+  border: 1px solid var(--rule);
+  padding: 1rem 1.1rem;
+}
+
+.field:focus,
+.area:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.alert {
+  color: var(--danger);
+}
+
+.footer-title {
+  margin-bottom: 0.85rem;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.btn {
+  background: var(--ink);
+  color: var(--button-text);
+  padding: 0.55rem 0.9rem;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.btn:hover {
+  background: var(--accent);
+}
+
+.btn-quiet {
+  border: 1px solid var(--rule);
+  color: var(--ink);
+  padding: 0.5rem 0.85rem;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.btn-quiet:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.math-copy {
+  color: var(--body);
+  font-size: 1.0625rem;
+  line-height: 1.9;
+}
+
+.math-copy p + p,
+.math-copy ul,
+.math-copy ol {
+  margin-top: 1rem;
+}
+
+.math-copy ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+}
+
+.math-copy ol {
+  list-style: decimal;
+  padding-left: 1.25rem;
+}
+
+.math-copy strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.math-copy h2,
+.math-copy h3 {
+  margin-top: 1.75rem;
+  color: var(--ink);
+  font-family: var(--font-serif);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.math-copy a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.math-copy a:hover {
+  text-decoration: underline;
+}
+
+.math-copy .katex {
+  color: var(--ink);
+  font-size: 1.05em;
+}
+
+.math-copy .katex-display {
+  margin: 1.25rem 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 0.25rem;
+}
+
+.math-copy .math-table-scroll {
+  margin: 1.25rem 0;
+  overflow-x: auto;
+}
+
+.math-copy table {
+  width: 100%;
+  min-width: 18rem;
+  border-collapse: collapse;
+  font-size: 0.95em;
+  line-height: 1.55;
+}
+
+.math-copy th,
+.math-copy td {
+  vertical-align: top;
+  text-align: left;
+  padding: 0.55rem 0.9rem 0.55rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.math-copy th {
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.math-copy tbody tr:last-child th,
+.math-copy tbody tr:last-child td {
+  border-bottom: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.night-focus:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}

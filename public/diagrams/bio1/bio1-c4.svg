@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" role="img" aria-label="ক্রানজের স্তর">
+  <rect width="760" height="440" fill="#ffffff"/>
+  <rect x="16" y="16" width="728" height="408" fill="#ffffff" stroke="#151515" stroke-width="1.5"/>
+  <text x="380.0" y="48.0" text-anchor="middle" font-family="Noto Sans Bengali, Bangla Sangam MN, sans-serif" font-size="20" font-weight="700" fill="#151515">ক্রানজের স্তর</text>
+  <rect x="80" y="90.0" width="600" height="100.7" fill="#f4f4f4" stroke="#151515" stroke-width="1.25"/><text x="380.0" y="146.3" text-anchor="middle" font-family="Noto Sans Bengali, Bangla Sangam MN, sans-serif" font-size="18" font-weight="600" fill="#151515">মেসোফিল</text><rect x="80" y="190.7" width="600" height="100.7" fill="#e7e7e7" stroke="#151515" stroke-width="1.25"/><text x="380.0" y="247.0" text-anchor="middle" font-family="Noto Sans Bengali, Bangla Sangam MN, sans-serif" font-size="18" font-weight="600" fill="#151515">বান্ডল শিথ</text><rect x="80" y="291.3" width="600" height="100.7" fill="#f7f7f7" stroke="#151515" stroke-width="1.25"/><text x="380.0" y="347.7" text-anchor="middle" font-family="Noto Sans Bengali, Bangla Sangam MN, sans-serif" font-size="18" font-weight="600" fill="#151515">নালিকা বান্ডল</text>
+</svg>

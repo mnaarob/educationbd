@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 676" role="img" aria-label="শ্রেণিবিন্যাসের ধাপ">
+  <rect width="720" height="676" rx="16" fill="#ffffff"/>
+  <text x="36" y="38" font-size="18" font-weight="700">শ্রেণিবিন্যাসের ধাপ</text>
+  <rect x="70" y="68" width="580" height="56" rx="12" fill="#f4f7fb" stroke="#151515" stroke-width="1.5"/>
+        <text x="360" y="103" text-anchor="middle" font-size="18">জগৎ</text>
+        <line x1="360" y1="124" x2="360" y2="142" stroke="#0054a5" stroke-width="2"/>
+             <polygon points="360,150 353,138 367,138" fill="#0054a5"/>
+<rect x="70" y="152" width="580" height="56" rx="12" fill="#f4f7fb" stroke="#151515" stroke-width="1.5"/>
+        <text x="360" y="187" text-anchor="middle" font-size="18">পর্ব</text>
+        <line x1="360" y1="208" x2="360" y2="226" stroke="#0054a5" stroke-width="2"/>
+             <polygon points="360,234 353,222 367,222" fill="#0054a5"/>
+<rect x="70" y="236" width="580" height="56" rx="12" fill="#f4f7fb" stroke="#151515" stroke-width="1.5"/>
+        <text x="360" y="271" text-anchor="middle" font-size="18">শ্রেণি</text>
+        <line x1="360" y1="292" x2="360" y2="310" stroke="#0054a5" stroke-width="2"/>
+             <polygon points="360,318 353,306 367,306" fill="#0054a5"/>
+<rect x="70" y="320" width="580" height="56" rx="12" fill="#f4f7fb" stroke="#151515" stroke-width="1.5"/>
+        <text x="360" y="355" text-anchor="middle" font-size="18">বর্গ</text>
+        <line x1="360" y1="376" x2="360" y2="394" stroke="#0054a5" stroke-width="2"/>
+             <polygon points="360,402 353,390 367,390" fill="#0054a5"/>
+<rect x="70" y="404" width="580" height="56" rx="12" fill="#f4f7fb" stroke="#151515" stroke-width="1.5"/>
+        <text x="360" y="439" text-anchor="middle" font-size="18">গোত্র</text>
+        <line x1="360" y1="460" x2="360" y2="478" stroke="#0054a5" stroke-width="2"/>
+             <polygon points="360,486 353,474 367,474" fill="#0054a5"/>
+<rect x="70" y="488" width="580" height="56" rx="12" fill="#f4f7fb" stroke="#151515" stroke-width="1.5"/>
+        <text x="360" y="523" text-anchor="middle" font-size="18">গণ</text>
+        <line x1="360" y1="544" x2="360" y2="562" stroke="#0054a5" stroke-width="2"/>
+             <polygon points="360,570 353,558 367,558" fill="#0054a5"/>
+<rect x="70" y="572" width="580" height="56" rx="12" fill="#f4f7fb" stroke="#151515" stroke-width="1.5"/>
+        <text x="360" y="607" text-anchor="middle" font-size="18">প্রজাতি</text>
+        
+</svg>

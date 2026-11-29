@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 424" role="img" aria-label="নিষেক">
+  <rect width="720" height="424" rx="16" fill="#ffffff"/>
+  <text x="36" y="38" font-size="18" font-weight="700">নিষেক</text>
+  <rect x="70" y="68" width="580" height="56" rx="12" fill="#f4f7fb" stroke="#151515" stroke-width="1.5"/>
+        <text x="360" y="103" text-anchor="middle" font-size="18">ডিম্বনালি</text>
+        <line x1="360" y1="124" x2="360" y2="142" stroke="#0054a5" stroke-width="2"/>
+             <polygon points="360,150 353,138 367,138" fill="#0054a5"/>
+<rect x="70" y="152" width="580" height="56" rx="12" fill="#f4f7fb" stroke="#151515" stroke-width="1.5"/>
+        <text x="360" y="187" text-anchor="middle" font-size="18">জাইগোট</text>
+        <line x1="360" y1="208" x2="360" y2="226" stroke="#0054a5" stroke-width="2"/>
+             <polygon points="360,234 353,222 367,222" fill="#0054a5"/>
+<rect x="70" y="236" width="580" height="56" rx="12" fill="#f4f7fb" stroke="#151515" stroke-width="1.5"/>
+        <text x="360" y="271" text-anchor="middle" font-size="18">৪৬</text>
+        <line x1="360" y1="292" x2="360" y2="310" stroke="#0054a5" stroke-width="2"/>
+             <polygon points="360,318 353,306 367,306" fill="#0054a5"/>
+<rect x="70" y="320" width="580" height="56" rx="12" fill="#f4f7fb" stroke="#151515" stroke-width="1.5"/>
+        <text x="360" y="355" text-anchor="middle" font-size="18">এক শুক্রাণু</text>
+        
+</svg>
