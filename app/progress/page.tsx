@@ -37,14 +37,14 @@ export default async function ProgressPage() {
         title="Progress"
         subtitle={
           name
-            ? `${name}, যে অধ্যায়ে কাজ বাকি সেখান থেকে আবার শুরু করো।`
-            : "যে অধ্যায়ে কাজ বাকি সেখান থেকে আবার শুরু করো।"
+            ? `${name}, যে অধ্যায়ে কাজ বাকি সেখান থেকে আবার শুরু করুন।`
+            : "যে অধ্যায়ে কাজ বাকি সেখান থেকে আবার শুরু করুন।"
         }
       />
 
       {progress.lastOpened ? (
         <p className="mb-14 text-center">
-          শেষবার খুলেছিলে{" "}
+          শেষবার খোলা হয়েছিল{" "}
           <Link href={`/problem/${progress.lastOpened.slug}`} className="text-accent no-underline hover:underline">
             {progress.lastOpened.title_bn}
           </Link>

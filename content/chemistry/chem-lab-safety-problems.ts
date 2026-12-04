@@ -13,7 +13,7 @@ export const chemLabSafetyProblems: WorkProblem[] = [
   ),
   problem(
     "গাঢ় অ্যাসিড পাতলা করা",
-    "$18.0\\,\\mathrm{M}$ $\\mathrm{H_2SO_4}$ থেকে $250\\,\\mathrm{mL}$ $0.500\\,\\mathrm{M}$ দ্রবণ করতে কত $\\mathrm{mL}$ গাঢ় অ্যাসিড নেবে? কীভাবে মেশাবে?",
+    "$18.0\\,\\mathrm{M}$ $\\mathrm{H_2SO_4}$ থেকে $250\\,\\mathrm{mL}$ $0.500\\,\\mathrm{M}$ দ্রবণ করতে কত $\\mathrm{mL}$ গাঢ় অ্যাসিড লাগে? কীভাবে মেশাতে হয়?",
     "$M_1V_1 = M_2V_2 \\Rightarrow 18.0 \\times V_1 = 0.500 \\times 250 \\Rightarrow V_1 = 6.94\\,\\mathrm{mL}$।\n\nপ্রথমে ফ্লস্কে পানি নিতে হয়, তারপর **অ্যাসিড ধীরে পানিতে** ঢেলে ঠান্ডা করে চিহ্ন পর্যন্ত পূরণ করতে হয়।",
   ),
   problem(
@@ -33,7 +33,7 @@ export const chemLabSafetyProblems: WorkProblem[] = [
   ),
   problem(
     "HCl স্টক পাতলা করা",
-    "$12.0\\,\\mathrm{M}$ $\\mathrm{HCl}$ থেকে $500\\,\\mathrm{mL}$ $0.100\\,\\mathrm{M}$ দ্রবণ করতে কত $\\mathrm{mL}$ স্টক নেবে?",
+    "$12.0\\,\\mathrm{M}$ $\\mathrm{HCl}$ থেকে $500\\,\\mathrm{mL}$ $0.100\\,\\mathrm{M}$ দ্রবণ করতে কত $\\mathrm{mL}$ স্টক লাগে?",
     "$M_1V_1=M_2V_2 \\Rightarrow 12.0\\times V_1 = 0.100\\times 500 \\Rightarrow V_1 = 4.17\\,\\mathrm{mL}$।\n\nঅ্যাসিডকে পানিতে ঢেলে চিহ্ন পর্যন্ত পূরণ করতে হয়। HCl সেকেন্ডারি স্ট্যান্ডার্ড—প্রাইমারি দিয়ে স্ট্যান্ডার্ডাইজ করতে হয়।",
   ),
   problem(
@@ -43,7 +43,7 @@ export const chemLabSafetyProblems: WorkProblem[] = [
   ),
   problem(
     "অক্সালিক অ্যাসিড ০.১০০ M",
-    "$100\\,\\mathrm{mL}$ $0.100\\,\\mathrm{M}$ $(COOH)_2\\cdot 2H_2O$ দ্রবণে কত গ্রাম ওজন করবে? ($M = 126\\,\\mathrm{g\\,mol^{-1}}$)",
+    "$100\\,\\mathrm{mL}$ $0.100\\,\\mathrm{M}$ $(COOH)_2\\cdot 2H_2O$ দ্রবণে কত গ্রাম ওজন করতে হয়? ($M = 126\\,\\mathrm{g\\,mol^{-1}}$)",
     "মোল $= 0.100 \\times 0.100 = 0.0100\\,\\mathrm{mol}$।\n\nভর $= 0.0100 \\times 126 = 1.26\\,\\mathrm{g}$।",
   ),
   problem(

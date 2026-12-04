@@ -1,0 +1,15 @@
+---
+description: Publication-ready Standard Bengali for all user-facing copy
+alwaysApply: true
+---
+
+# Bangla language
+
+All user-facing Bangla (questions, answers, notes, MCQ, UI, errors) must be প্রমিত বাংলা: textbook spelling, full কার/যুক্তাক্ষর, formal grammar, natural word order.
+
+- Do not omit letters, vowel signs, or clusters. Do not use colloquial, phonetic, or machine-translated Bangla.
+- Keep academic meaning; do not rewrite a stem just to sound smoother if that changes the physics/chemistry.
+- UI chrome may stay English where the product already does (Notes, Q & A, Reveal answers). Subject content stays Bangla.
+- Standard terms: দ্রুতি (not চাল for speed), পাস্কাল (unit), প্যাসকেলের সূত্র (Pascal's law), রেনল্ডস.
+- Render math with KaTeX via `MathContent`; never leave raw `$...$` in visible UI.
+- Proofread affected Bangla before finishing an edit.

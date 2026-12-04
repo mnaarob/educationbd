@@ -17,17 +17,32 @@ function safeUrl(url: string) {
   return "";
 }
 
-export function MathContent({ markdown }: { markdown: string }) {
+export function MathContent({
+  markdown,
+  className,
+  paragraphClassName,
+  inline = false,
+}: {
+  markdown: string;
+  className?: string;
+  paragraphClassName?: string;
+  inline?: boolean;
+}) {
   if (!markdown.trim()) return null;
 
+  const Tag = inline ? "span" : "div";
+
   return (
-    <div className="math-copy">
+    <Tag className={["math-copy", inline ? "math-copy-inline" : "", className].filter(Boolean).join(" ")}>
       <ReactMarkdown
         skipHtml
         urlTransform={safeUrl}
         remarkPlugins={[remarkMath, remarkGfm]}
         rehypePlugins={[[rehypeKatex, { throwOnError: false, strict: "ignore" }]]}
         components={{
+          p: inline
+            ? ({ children }) => <span>{children}</span>
+            : ({ children }) => <p className={paragraphClassName}>{children}</p>,
           table: ({ children }) => (
             <div className="math-table-scroll">
               <table>{children}</table>
@@ -37,6 +52,6 @@ export function MathContent({ markdown }: { markdown: string }) {
       >
         {markdown}
       </ReactMarkdown>
-    </div>
+    </Tag>
   );
 }

@@ -34,7 +34,7 @@ export type WorkProblem = {
 export type ChapterWork = {
   notes_md: string;
   qa: QaBank;
-  problems: WorkProblem[];
+  problems?: WorkProblem[];
   mcqs: Mcq[];
 };
 

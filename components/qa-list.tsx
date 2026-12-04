@@ -3,13 +3,14 @@
 import { useState } from "react";
 import type { QaBank, QaItem, StimulusItem } from "@/content/chemistry/types";
 import { bnDigits } from "@/lib/format";
+import { MathContent } from "./math-content";
 
 function HiddenAnswer({ answer }: { answer: string }) {
   const [open, setOpen] = useState(false);
   return (
     <div className="mt-3">
       {open ? (
-        <p className="leading-8 text-body">{answer}</p>
+        <MathContent markdown={answer} className="leading-8" />
       ) : (
         <button type="button" className="btn-quiet" onClick={() => setOpen(true)}>
           Reveal answers
@@ -25,7 +26,11 @@ function ItemList({ items, start = 1 }: { items: QaItem[]; start?: number }) {
       {items.map((item, index) => (
         <li key={index}>
           <p className="font-sans text-sm text-muted">{bnDigits(start + index)}</p>
-          <p className="mt-1 font-medium text-ink">{item.q}</p>
+          <MathContent
+            markdown={item.q}
+            className="math-copy-on-ink"
+            paragraphClassName="mt-1 font-medium text-ink"
+          />
           <HiddenAnswer answer={item.a} />
         </li>
       ))}
@@ -45,16 +50,18 @@ function StimulusCard({ item, index }: { item: StimulusItem; index: number }) {
   return (
     <article className="border-b border-rule pb-10">
       <p className="font-sans text-sm text-muted">উদ্দীপক {bnDigits(index + 1)}</p>
-      <h3 className="mt-1 font-serif text-[1.25rem] font-bold text-ink">{item.title}</h3>
-      <p className="mt-3 leading-8 text-body">{item.stem}</p>
+      <h3 className="mt-1 font-serif text-[1.25rem] font-bold text-ink">
+        <MathContent markdown={item.title} inline />
+      </h3>
+      <MathContent markdown={item.stem} className="mt-3 leading-8" />
       <ol className="mt-6 space-y-5">
         {parts.map((part) => (
           <li key={part.mark}>
             <p className="font-medium leading-8 text-ink">
               <span className="font-sans text-muted">{part.mark}. </span>
-              {part.row.q}
+              <MathContent markdown={part.row.q} inline />
             </p>
-            {open ? <p className="mt-2 leading-8 text-body">{part.row.a}</p> : null}
+            {open ? <MathContent markdown={part.row.a} className="mt-2 leading-8" /> : null}
           </li>
         ))}
       </ol>

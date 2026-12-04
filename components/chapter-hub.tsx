@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { chapterSections } from "@/lib/chapter-work";
+import { getChapterWork, sectionsForWork } from "@/lib/chapter-work";
 
 const hints: Record<string, string> = {
   notes: "অধ্যায়ের মূল পাঠ",
@@ -15,9 +15,10 @@ export function ChapterHub({
   paperSlug: string;
   chapterSlug: string;
 }) {
+  const sections = sectionsForWork(getChapterWork(chapterSlug));
   return (
     <ul className="mx-auto grid max-w-2xl grid-cols-1 gap-3 sm:grid-cols-2">
-      {chapterSections.map((section) => (
+      {sections.map((section) => (
         <li key={section.id}>
           <Link
             href={`/paper/${paperSlug}/${chapterSlug}/${section.id}`}

@@ -3,6 +3,7 @@
 import { useState } from "react";
 import type { Mcq } from "@/content/chemistry/types";
 import { bnDigits } from "@/lib/format";
+import { MathContent } from "./math-content";
 
 const letters = ["ক", "খ", "গ", "ঘ"] as const;
 
@@ -17,7 +18,7 @@ export function McqList({ questions }: { questions: Mcq[] }) {
         return (
           <li key={index} className="border-b border-rule pb-10">
             <p className="font-sans text-sm text-muted">{bnDigits(index + 1)}</p>
-            <p className="mt-2 text-[1.05rem] leading-8 text-ink">{question.stem}</p>
+            <MathContent markdown={question.stem} className="math-copy-on-ink mt-2 text-[1.05rem] leading-8" />
             <ul className="mt-5 space-y-2">
               {question.options.map((option, optionIndex) => {
                 const selected = choice === optionIndex;
@@ -47,7 +48,7 @@ export function McqList({ questions }: { questions: Mcq[] }) {
                       </span>
                       <span>
                         <span className="mr-2 text-muted">{letters[optionIndex]}.</span>
-                        {option}
+                        <MathContent markdown={option} inline />
                       </span>
                     </button>
                   </li>
@@ -56,7 +57,9 @@ export function McqList({ questions }: { questions: Mcq[] }) {
             </ul>
             {open ? (
               <p className="mt-4 text-sm leading-7 text-accent">
-                সঠিক: {letters[question.answer]}. {question.options[question.answer]} — {question.why}
+                সঠিক: {letters[question.answer]}.{" "}
+                <MathContent markdown={question.options[question.answer]} inline /> —{" "}
+                <MathContent markdown={question.why} inline />
               </p>
             ) : null}
           </li>

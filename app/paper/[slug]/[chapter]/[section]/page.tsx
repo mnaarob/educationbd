@@ -8,10 +8,10 @@ import { QaList } from "@/components/qa-list";
 import { WorkProblems } from "@/components/work-problems";
 import { getChapter } from "@/lib/data";
 import {
-  chapterSections,
   getChapterWork,
   isChapterSection,
   sectionLabel,
+  sectionsForWork,
 } from "@/lib/chapter-work";
 
 type Params = { slug: string; chapter: string; section: string };
@@ -37,6 +37,9 @@ export default async function ChapterSectionPage({ params }: { params: Promise<P
   ]);
 
   if (!chapter || !work) notFound();
+  if (section === "problems" && !work.problems?.length) notFound();
+
+  const sections = sectionsForWork(work);
 
   return (
     <main>
@@ -59,7 +62,7 @@ export default async function ChapterSectionPage({ params }: { params: Promise<P
       </nav>
       <PageHeading title={sectionLabel(section)} />
       <nav aria-label="Chapter sections" className="mb-10 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm">
-        {chapterSections.map((item) => (
+        {sections.map((item) => (
           <Link
             key={item.id}
             href={`/paper/${slug}/${chapter.slug}/${item.id}`}
@@ -72,7 +75,9 @@ export default async function ChapterSectionPage({ params }: { params: Promise<P
       </nav>
       {section === "notes" ? <MathContent markdown={work.notes_md} /> : null}
       {section === "qa" ? <QaList bank={work.qa} /> : null}
-      {section === "problems" ? <WorkProblems problems={work.problems} /> : null}
+      {section === "problems" && work.problems?.length ? (
+        <WorkProblems problems={work.problems} />
+      ) : null}
       {section === "mcq" ? <McqList questions={work.mcqs} /> : null}
     </main>
   );

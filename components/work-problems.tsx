@@ -9,7 +9,9 @@ export function WorkProblems({ problems }: { problems: WorkProblem[] }) {
       {problems.map((problem, index) => (
         <li key={index} className="border-b border-rule pb-12">
           <p className="font-sans text-sm text-muted">{bnDigits(index + 1)}</p>
-          <h2 className="mt-1 font-serif text-[1.35rem] font-bold text-ink">{problem.title}</h2>
+          <h2 className="mt-1 font-serif text-[1.35rem] font-bold text-ink">
+            <MathContent markdown={problem.title} inline />
+          </h2>
           <div className="mt-4">
             <MathContent markdown={problem.statement_md} />
           </div>
